@@ -1,0 +1,2 @@
+# Halaman pertama saat membuka http://localhost:8080/peminjaman/ adalah beranda.
+DirectoryIndex beranda.html index.php
